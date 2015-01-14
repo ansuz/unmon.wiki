@@ -6,6 +6,8 @@
 
 No, you do not. `static/nav.json` is not cached by the server. It's sent as is each time it's requested.
 
+Do keep in mind, however, that you can use any number of templates. This question is really only applicable to the default template.
+
 ## Can I include nested sections in my sidebar navigation?
 
 I've kept **unmon**'s front and back end as distinct as possible, but the code I've provided has only been tested with the default HTML. 
