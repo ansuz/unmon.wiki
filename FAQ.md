@@ -10,7 +10,13 @@ Do keep in mind, however, that you can use any number of templates. This questio
 
 ## Can I include nested sections in my sidebar navigation?
 
-I've kept **unmon**'s front and back end as distinct as possible, but the code I've provided has only been tested with the default HTML. 
+As noted above, the sidebar is really just part of the default template. You can change it however you want:
+
+1. Look in `unmon/md` for `template.html` and modify it however you wish.
+2. Look in `unmon/static` for all the supplementary files:
+  * javascript
+  * css
+  * json for UI configuration
 
 ## Can I nest folders in my markdown directory?
 
