@@ -71,4 +71,4 @@ Yes, there are a few:
 
 ## What do I need to know to write a plugin?
 
-Ultimately that depends on what you expect it to do, but you can find more info about how unmon manages plugins [here](/unmon/init).
+Ultimately that depends on what you expect it to do, but you can find more info about how unmon manages plugins [here](init).
