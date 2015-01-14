@@ -67,6 +67,10 @@ That includes:
 5. A markdown rendering and templating plugin, which makes it easy for me to produce content, and serve it in an attractive format.
 6. A single fileserving plugin, for one off routes like a 404 page.
 
+## Non-standard/3rd-party plugins
+
+1. [phpjs](https://github.com/ansuz/phpjs) lets you write serverside js as you would write php: inlined between html. When you browse to a file, it is loaded, parsed, and evaluated, with the results of all js functions with <?js ?> tags swapped into the position of the tag. It's meant for prototyping serverside functions without having to restart your server. It may also be suitable for single page applications (for which you wouldn't want to create a full plugin/route).
+
 ## Stitching plugins together
 
 There are really just three significant functions involved in producing a working server. Depending on your intentions, you may not even need all of them.
