@@ -4,6 +4,8 @@ I've called it different things depending on the context. Most generally, it's a
 
 The main idea is that **everything is a plugin**. As such, you can **unplug** all of its constituents. Of course, this would leave you with a program that accomplished absolutely nothing.
 
+**unmon** is meant to make writing simple applications easy. _The filesystem is the database_. _The init script is the configuration file_. Lots of programs out there have their own domain specific language for launch time configuration. **unmon** just uses Javascript for everything.
+
 ## Why is it notable?
 
 The **unmon** _"framework"_ basically fits in one file: **unmon.js**. As such, it's more of an init script than anything. If you are familiar with other scriptable configuration and init systems, like **.bashrc**, then you should have an easy time understanding this model.
